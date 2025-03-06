@@ -4,6 +4,7 @@
 <p align="left">
     <img src="https://github.com/user-attachments/assets/7b3bd114-ff2e-4bfe-b8db-112a808d83b4" width="600">
 </p>
+
 ### develop / feature
 기능 개발 시 `develop` -> `feature/#[이슈 번호]`로 분기하여, 개발 완료 후 `develop`으로 **rebase and merge**합니다.
 
