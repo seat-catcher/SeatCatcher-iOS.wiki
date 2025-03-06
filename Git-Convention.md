@@ -17,3 +17,18 @@ QA 진행 후, `develop`으로 **squash and merge** 및 `master`로 **merge**�
 배포 버전에서 버그 발견 시, `master` -> `hotfix/#[이슈 번호]/[버전 번호]`로 분기합니다.
 
 버그 픽스 후, `develop`으로 **squash and merge** 및 `master`로 **merge**한 뒤, `master`를 배포하고 태그를 작성합니다.
+# 이슈 제목
+```
+[label] 이슈 제목
+ex> [feat] 온보딩 UI 구현 
+```
+# PR 제목
+```
+[#이슈 번호] PR 제목
+ex> [#6] 온보딩 UI 구현
+```
+# 커밋 메시지
+```
+[#이슈 번호] 커밋 메시지
+ex> [#6] 온보딩 UI 구현
+```
